@@ -54,7 +54,7 @@ import { Component } from '@angular/core';
 
           <!-- CTA Secondaire -->
           <a
-            href="https://wa.me/32XXXXXXXXX"
+            href="https://wa.me/32489563774"
             target="_blank"
             rel="noopener noreferrer"
             class="inline-flex items-center justify-center gap-2 px-8 py-4 text-lg font-semibold text-white border-2 border-white/80 hover:bg-white/10 rounded-lg transition-all duration-300"

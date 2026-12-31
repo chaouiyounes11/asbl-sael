@@ -210,7 +210,7 @@ interface NavLink {
 
             <!-- WhatsApp -->
             <a
-              href="https://wa.me/32XXXXXXXXX"
+              href="https://wa.me/32489563774"
               target="_blank"
               rel="noopener noreferrer"
               (click)="closeMenu()"
